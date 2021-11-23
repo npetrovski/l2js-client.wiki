@@ -17,7 +17,7 @@ Although this library can be extended and used for general purposes, it has been
 ## Example Usage :
 
 ```js
-import { Schema, Stream } from "l2js-binary-schema";
+import { Schema, Stream } from "l2js-client/mmocore/schema/Schema";
 
 const shm = Schema({
   b1: {
